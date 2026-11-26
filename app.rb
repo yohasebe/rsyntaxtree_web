@@ -289,16 +289,9 @@ end
 
 sample1 = []
 sample1 << "[S"
-sample1 << "  [NP |R| SyntaxTree]"
-sample1 << "  [VP"
-sample1 << "    [V generates]"
-sample1 << "    [NP"
-sample1 << "      [%Adj #\\+multilingual\\"
-sample1 << "            \\+beautiful]"
-sample1 << "      [NP syntax\\"
-sample1 << "          trees]"
-sample1 << "    ]"
-sample1 << "  ]"
-sample1 << "]"
+sample1 << "  [NP [D The] [N cat]]"
+sample1 << "  [VP [V sat]"
+sample1 << "    [PP [P on]"
+sample1 << "      [NP [D the] [N mat]]]]]"
 
 $SAMPLE1 = sample1.join("\n")
