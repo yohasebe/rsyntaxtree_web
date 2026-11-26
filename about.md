@@ -12,9 +12,13 @@ The original version of RSyntaxTree was inspired by [phpSyntaxTree](http://ironc
 
 ### What's new
 
-As of **2.8.0** (November 2026). Dates and details for every release are in
+As of **2.9.0** (November 2026). Dates and details for every release are in
 the [changelog](https://yohasebe.github.io/rsyntaxtree/changelog).
 
+* `+=1` on two labels draws the path through the tree between them heavier, in the emphasis colour
+* `V spacing` and `Label air` default to 1.0 and 0.2, and `Color` to Modern, so a tree sits closer
+* The lines of a wrapped label close up with `Label air`, and branches to a single or middle child hang straight
+* The dashed lines between nodes are now called links
 * `@red(...)` colours part of a label: a word, a line, or the shapes in it — `look @red(at) it`, `NP\n@gray(___*note*___)`
 * `Tidy layout: High` no longer squeezes a pair of branches far narrower than the ones below it
 * Movement paths keep clear of labels packed under their ends, and a path to a phrase stops at the phrase's edge
