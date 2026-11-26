@@ -289,9 +289,20 @@ end
 
 sample1 = []
 sample1 << "[S"
-sample1 << "  [NP [D The] [N cat]]"
-sample1 << "  [VP [V sat]"
-sample1 << "    [PP [P on]"
-sample1 << "      [NP [D the] [N mat]]]]]"
+sample1 << "  [NP"
+sample1 << "    [D The]"
+sample1 << "    [N cat]"
+sample1 << "  ]"
+sample1 << "  [VP"
+sample1 << "    [V sat]"
+sample1 << "    [PP"
+sample1 << "      [P on]"
+sample1 << "      [NP"
+sample1 << "        [D the]"
+sample1 << "        [N mat]"
+sample1 << "      ]"
+sample1 << "    ]"
+sample1 << "  ]"
+sample1 << "]"
 
 $SAMPLE1 = sample1.join("\n")
