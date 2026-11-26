@@ -16,6 +16,7 @@ As of **2.9.0** (November 2026). Dates and details for every release are in
 the [changelog](https://yohasebe.github.io/rsyntaxtree/changelog).
 
 * `+=1` on two labels draws the path through the tree between them heavier, in the emphasis colour
+* A link can carry a short text, such as a judgement mark: `+>1"*"`
 * `V spacing` and `Label air` default to 1.0 and 0.2, and `Color` to Modern, so a tree sits closer
 * The lines of a wrapped label close up with `Label air`, and branches to a single or middle child hang straight
 * The dashed lines between nodes are now called links
