@@ -12,9 +12,10 @@ The original version of RSyntaxTree was inspired by [phpSyntaxTree](http://ironc
 
 ### What's new
 
-As of **2.9.1** (November 2026). Dates and details for every release are in
+As of **2.10.0** (November 2026). Dates and details for every release are in
 the [changelog](https://yohasebe.github.io/rsyntaxtree/changelog).
 
+* `Tidy layout` no longer sets a branch through a neighbouring label, nor a boxed label against the edge of its neighbour's box
 * An arrowhead on a straight connector (`+->1`) sits at the end of the line, pointing at its node
 * `+=1` on two labels draws the path through the tree between them heavier, in the emphasis colour
 * A link can carry a short text, such as a judgement mark: `+>1"*"`
