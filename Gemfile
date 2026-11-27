@@ -14,7 +14,7 @@ gem "rake"
 # top of the old red-colors.
 gem "red-colors", ">= 0.5.0"
 gem "redcarpet"
-gem "rsyntaxtree", ">=2.9.0"
+gem "rsyntaxtree", ">=2.9.1"
 gem "sinatra"
 gem "uglifier"
 gem "unicorn"
